@@ -27,7 +27,7 @@ function page(i) {
   const month = (iso) => { const [y, m] = iso.split('-'); return cjk ? `${y}年${+m}月` : new Date(Date.UTC(y, m - 1)).toLocaleString('en', { month: 'short', year: 'numeric', timeZone: 'UTC' }); };
   const day = (iso) => { const [y, m, d] = iso.split('-'); return cjk ? `${y}年${+m}月${+d}日` : new Date(iso).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }); };
   const here = c.site + lang.dir;
-  const person = { '@context': 'https://schema.org', '@type': 'Person', name: 'Andy Hung', jobTitle: 'Head of Alliance', worksFor: { '@type': 'Organization', name: 'Pacific Meta' }, url: c.site, image: c.site + 'andy-portrait.jpg', sameAs: Object.values(c.links) };
+  const person = { '@context': 'https://schema.org', '@type': 'Person', name: 'Andy Hung', jobTitle: 'Head of Alliance', worksFor: { '@type': 'Organization', name: 'Pacific Meta' }, url: c.site, image: c.site + 'andy-hung.jpg', sameAs: Object.values(c.links) };
 
   return `<!DOCTYPE html>
 <html lang="${lang.code}">
@@ -70,7 +70,7 @@ ${LANGS.map((l, k) => (k === i ? `    <span aria-current="true" lang="${l.code}"
     <p>${t(c.intro.body)}</p>
     <p class="hero-links">${ext(c.links.linkedin, 'LinkedIn')} ${ext(c.links.x, 'X')} ${ext(c.links.instagram, 'Instagram')}</p>
   </div>
-  <img src="${up}andy-portrait.jpg" width="682" height="1024" alt="${t(c.ui.portraitAlt)}">
+  <img src="${up}andy-hung.jpg" width="1280" height="853" alt="${t(c.ui.portraitAlt)}">
 </section>
 
 <section id="work" class="wrap">
