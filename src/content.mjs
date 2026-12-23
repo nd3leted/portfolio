@@ -246,6 +246,6 @@ export const ui = {
   stablecoinCaption: ['Moderating at Japan Stablecoin Summit #2, February 2026.', 'Japan Stablecoin Summit #2でモデレーターを担当。2026年2月。', '主持 Japan Stablecoin Summit #2 座談，2026年2月。'],
   stageAlt: ['The Lockers Tokyo singing on stage in black with yellow ties', '黒い衣装に黄色のタイで歌うThe Lockers Tokyo', 'The Lockers Tokyo 身穿黑衣、結上黃色領帶在台上演唱'],
   stageCaption: ['Japan Barbershop Chorus Festival, Tokyo, October 2025', '日本バーバーショップ・コーラス・フェスティバル（2025年10月、東京）', 'Japan Barbershop Chorus Festival（2025年10月，東京）'],
-  portraitAlt: ['Andy Hung standing outside a shop hung with lanterns', 'ランタンが飾られた店先に立つAndy Hung', 'Andy Hung 站在掛滿燈籠的店舖外'],
+  portraitAlt: ['Andy Hung speaking on stage at Blockchain Summit 2026 Autumn', 'Blockchain Summit 2026 Autumnのステージで話すAndy Hung', 'Andy Hung 在 Blockchain Summit 2026 Autumn 台上發言'],
   talkAlt: ['Andy Hung moderating at Merkle Science Meet Hong Kong', 'Merkle Science Meet Hong Kongでモデレーターを務めるAndy Hung', 'Andy Hung 在 Merkle Science Meet Hong Kong 擔任主持人'],
 };
