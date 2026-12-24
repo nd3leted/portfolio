@@ -11,63 +11,54 @@ export const links = {
   instagram: 'https://instagram.com/andyisnotando',
 };
 
+// In large type, "|" marks where a Japanese or Chinese line may break. It is never shown.
 export const intro = {
   title: ['Andy Hung, Head of Alliance at Pacific Meta', 'Andy Hung | Pacific Meta アライアンス責任者', 'Andy Hung | Pacific Meta 聯盟合作主管'],
   lead: [
-    'I connect overseas blockchain companies with Japanese banks and enterprises.',
-    '海外のブロックチェーン企業と、日本の金融機関・事業会社をつないでいます。',
-    '我為海外區塊鏈公司與日本的銀行和企業牽線搭橋。',
+    'I help great, secure technology from around the world take root in Japan.',
+    '安全で優れた|世界の技術を、|日本に|根づかせる。',
+    '讓世界各地|安全而出色的|技術，|在日本|落地生根。',
   ],
   body: [
-    'Head of Alliance at Pacific Meta in Tokyo. I’m from Hong Kong, and I work in English, Japanese, Mandarin and Cantonese.',
-    '東京のPacific Metaでアライアンス責任者を務めています。香港出身で、英語・日本語・中国語（北京語・広東語）で仕事をしています。',
-    '現於東京 Pacific Meta 擔任聯盟合作主管。我來自香港，工作語言為英語、日語、普通話和廣東話。',
+    'I’m Head of Alliance at Pacific Meta in Tokyo. Today the work is mostly blockchain; before that it was cross-border M&A and renewable energy. I’m from Hong Kong, and I work in English, Japanese, Mandarin and Cantonese.',
+    '東京のPacific Metaでアライアンス責任者を務めています。現在はブロックチェーンが中心ですが、以前はクロスボーダーM&Aや再生可能エネルギーの投資案件に携わっていました。香港出身で、英語・日本語・中国語（北京語・広東語）で仕事をしています。',
+    '現於東京 Pacific Meta 擔任聯盟合作主管。目前以區塊鏈項目為主，此前從事跨境併購和可再生能源投資。我來自香港，工作語言為英語、日語、普通話和廣東話。',
+  ],
+  whyTitle: ['Why I do this', 'この仕事をする理由', '我為何做這份工作'],
+  why: [
+    'Technology only matters if people can trust it. I’ve felt the pain of a hack first-hand, so I put safety and trust first. Japan’s established institutions have spent decades earning the public’s trust, and they need technology that is just as dependable. Bringing it to the public within the rules is hard, and that’s what makes it worth doing.',
+    'どんなに優れた技術も、信頼されなければ社会に広まりません。ハッキングの痛みを身をもって知っているので、安全と信頼を最優先に考えています。日本を支える企業や金融機関は、長い年月をかけて信頼を築いてきました。だからこそ、その信頼に応えられる技術が必要です。規制を守りながら社会に届けるのは簡単ではありませんが、取り組む価値があると考えています。',
+    '再出色的技術，得不到信任也無法普及。我親身嘗過黑客攻擊之痛，所以凡事以安全和信任為先。日本的老牌企業和金融機構花了數十年才贏得大眾信任，它們需要同樣值得信賴的技術。要在合規的前提下把這些技術帶給大眾並不容易，但正因如此，才值得去做。',
   ],
 };
 
 // Both are shown with a plus sign.
 export const totals = { contracts: 40, organizations: 40, since: 2024 };
 
-// from: who I brought. to: where they landed. how: what I did in between.
+// from: who I brought. to: where they landed in Japan. how: what I did in between.
 export const work = [
   {
     when: ['Now', '現在', '現在'],
     from: 'Hashgraph',
     to: ['Japanese financial institutions', '日本の金融機関', '日本金融機構'],
-    how: ['Lead business development', '事業開発を主導', '主導業務拓展'],
+    how: ['Leading business development', '事業開発を主導', '主導業務拓展'],
     note: [
-      'Pacific Meta’s support for Hashgraph in Japan, announced in December 2026.',
-      'Pacific MetaによるHashgraphの日本展開支援。2026年12月に発表。',
-      'Pacific Meta 支援 Hashgraph 拓展日本市場，於2026年12月公布。',
+      'Hashgraph builds blockchain software for financial services. I lead the work introducing it to banks and payment companies in Japan, which began in November 2026.',
+      '金融サービス向けのブロックチェーン基盤を開発する会社です。国内の銀行や決済事業者に紹介し、実証につなげる支援を、2026年11月から主導しています。',
+      'Hashgraph 為金融服務業開發區塊鏈軟件。自2026年11月起，我主導將它介紹給日本的銀行和支付公司。',
     ],
     url: PM + '/news/press-release/hashgraph-japan-financial-institutions/',
   },
   {
-    when: ['2026', '2026年', '2026年'],
-    from: ['Anseta, Four Pillars, DSRV', 'Anseta、Four Pillars、DSRV', 'Anseta、Four Pillars、DSRV'],
-    to: ['DEP Protocol', 'DEPプロトコル', 'DEP Protocol'],
-    how: ['Recruited the validators', 'バリデータを招致', '招攬驗證者'],
-    note: [
-      'Led Pacific Meta’s search for overseas genesis validators. All three joined.',
-      '海外のジェネシスバリデータ候補の開拓を主導し、3社が参画。',
-      '主導 Pacific Meta 物色海外創世驗證者的工作，三家公司均已加入。',
-    ],
-    url: 'https://www.zaikei.co.jp/releases/3711254/',
-  },
-  {
-    when: ['Oct 2026', '2026年10月', '2026年10月'],
-    from: ['Solana Foundation, OP Labs, Aptos Labs', 'Solana Foundation、OP Labs、Aptos Labs', 'Solana Foundation、OP Labs、Aptos Labs'],
-    to: 'Blockchain Summit 2026 Autumn',
-    how: ['Signed the sponsors', 'スポンサーを獲得', '簽下贊助商'],
-    note: ['Tokyo. 361 attendees.', '東京で開催。来場361名。', '於東京舉行，361人出席。'],
-    url: PM + '/event/bcs-2026-autumn/',
-  },
-  {
     when: ['Jul 2026', '2026年7月', '2026年7月'],
     from: ['Fireblocks, Anchorage Digital, Blockaid, Monad', 'Fireblocks、Anchorage Digital、Blockaid、Monad', 'Fireblocks、Anchorage Digital、Blockaid、Monad'],
-    to: 'Onchain Finance Summit',
+    to: ['A summit co-hosted with SMBC Nikko at KDDI’s headquarters', 'SMBC日興証券らと|共同主催し、|KDDI高輪本社で|開いたサミット', '與 SMBC |日興證券合辦、|在 KDDI 總部|舉行的峰會'],
     how: ['Signed the sponsors', 'スポンサーを獲得', '簽下贊助商'],
-    note: ['Tokyo. 238 attendees.', '東京で開催。来場238名。', '於東京舉行，238人出席。'],
+    note: [
+      'Fireblocks and Anchorage Digital safeguard digital assets for institutions, and Blockaid detects fraud and attacks. Onchain Finance Summit, Tokyo. 238 attendees. Mitsui & Co., SMBC Group and Visa were among the speakers.',
+      'FireblocksとAnchorage Digitalは機関投資家や企業のデジタル資産を安全に管理し、Blockaidは詐欺や攻撃を検知する会社です。Onchain Finance Summit（東京）、来場238名。三井物産、三井住友フィナンシャルグループ、Visaなどが登壇しました。',
+      'Fireblocks 和 Anchorage Digital 為機構保管數碼資產，Blockaid 則偵測詐騙和攻擊。Onchain Finance Summit（東京），238人出席。講者包括三井物產、三井住友金融集團和 Visa 的代表。',
+    ],
     url: PM + '/event/ofs-2026/',
   },
   {
@@ -76,34 +67,70 @@ export const work = [
     to: 'KDDI',
     how: ['Brokered the deal', '契約と橋渡しを担当', '促成合作'],
     note: [
-      'STEPN sneakers modeled on KDDI’s INFOBAR phone. 200 pieces, sold out. I managed the contract with STEPN’s operator FSL and worked between both teams until launch.',
-      'KDDIの「INFOBAR」をモチーフにしたSTEPNのNFTスニーカー。全200点が完売。STEPN運営元FSLとの契約を担当し、発売まで両社の橋渡しをしました。',
-      '以 KDDI 手機「INFOBAR」為設計靈感的 STEPN NFT 運動鞋，共200件，全部售罄。我負責與 STEPN 營運商 FSL 的合約，並居中協調雙方團隊直至推出。',
+      'Digital sneakers for the fitness app STEPN, modeled on KDDI’s INFOBAR phone. All 200 sold out. I managed the contract with STEPN’s operator, FSL, and worked between both teams until launch.',
+      'フィットネスアプリ「STEPN」とKDDI「INFOBAR」のコラボレーション。INFOBARをモチーフにしたデジタルスニーカー（NFT）全200点が完売しました。STEPN運営元FSLとの契約を担当し、発売まで両社の橋渡しをしました。',
+      '健身應用程式 STEPN 的數碼運動鞋，設計靈感來自 KDDI 手機「INFOBAR」，200件全部售罄。我負責與 STEPN 營運商 FSL 的合約，並居中協調雙方團隊直至推出。',
     ],
     url: PM + '/usecase/usecase-kddi/',
   },
   {
-    when: ['Aug 2025', '2025年8月', '2025年8月'],
-    from: ['BitGo, Figment, Kiln, Stacks', 'BitGo、Figment、Kiln、Stacks', 'BitGo、Figment、Kiln、Stacks'],
-    to: 'Bitcoin Summit Japan',
+    when: ['Oct 2026', '2026年10月', '2026年10月'],
+    from: ['Solana Foundation, OP Labs, Aptos Labs', 'Solana Foundation、OP Labs、Aptos Labs', 'Solana Foundation、OP Labs、Aptos Labs'],
+    to: ['A summit supported by SMBC Group, Mizuho, Mitsui & Co. and KDDI', '三井住友FG、|みずほ銀行、|三井物産、|KDDIが|特別協力した|サミット', '三井住友金融集團、|瑞穗銀行、|三井物產|和 KDDI |支持的峰會'],
     how: ['Signed the sponsors', 'スポンサーを獲得', '簽下贊助商'],
     note: [
-      'Tokyo. I also moderated a panel on how companies can hold and use BTC.',
-      '東京で開催。企業によるBTCの保有・活用をテーマにしたパネルでは、モデレーターも担当。',
-      '於東京舉行。我亦主持了一場關於企業如何持有和運用 BTC 的座談。',
+      'Blockchain Summit 2026 Autumn, Tokyo. 361 attendees. OP Labs shared a panel with Sony, Mitsui & Co. and Toyota Blockchain Lab.',
+      'Blockchain Summit 2026 Autumn（東京）、来場361名。OP Labsは、ソニーグループ、三井物産、Toyota Blockchain Labと同じパネルに登壇しました。',
+      'Blockchain Summit 2026 Autumn（東京），361人出席。OP Labs 與 Sony 集團、三井物產和 Toyota Blockchain Lab 同台座談。',
     ],
-    url: PM + '/event/bitcoin-summit-japan-2025/',
+    url: PM + '/event/bcs-2026-autumn/',
+  },
+  {
+    when: ['2022 to 2023', '2022〜2023年', '2022至2023年'],
+    from: ['A carbon credit company', 'カーボンクレジット|企業', '碳信用公司'],
+    to: ['A Japanese energy company', '日本のエネルギー企業', '日本能源公司'],
+    how: ['Advised on the acquisition', '買収を支援', '協助完成收購'],
+    note: [
+      'Cross-border M&A at Yamada Consulting Group. I worked between sellers in Singapore, the client’s board and the due diligence advisors.',
+      '山田コンサルティンググループ在籍時に担当したクロスボーダーM&A。シンガポールの売り手、顧客企業の取締役会、デューデリジェンスの専門家の間で調整にあたりました。',
+      '任職 Yamada Consulting Group 期間參與的跨境併購，負責協調新加坡賣方、客戶董事會和盡職審查顧問。',
+    ],
+  },
+  {
+    when: ['2026', '2026年', '2026年'],
+    from: ['Anseta, Four Pillars, DSRV', 'Anseta、Four Pillars、DSRV', 'Anseta、Four Pillars、DSRV'],
+    to: ['DEP Protocol', 'DEPプロトコル', 'DEP Protocol'],
+    how: ['Recruited the operators', '運営に加わる企業を開拓', '招攬營運夥伴'],
+    note: [
+      'A Tokyo company’s network for checking that an app user is a real person. I led the search for overseas companies to help run it, and all three joined.',
+      'アプリの利用者が本物の人間かどうかを確かめる、日本発のネットワークです。運営に加わる海外企業の開拓を主導し、3社が参画しました。',
+      '源自日本的網絡，用以核實應用程式用戶是否真人。我主導物色參與營運的海外公司，三家均已加入。',
+    ],
+    url: 'https://www.zaikei.co.jp/releases/3711254/',
   },
 ];
+
+// Shown under the list. {0} and {1} become links.
+export const also = {
+  text: [
+    'I’ve also supported alliance work for {0} and for {1}.',
+    'このほか、{0}や、{1}でも、アライアンスを支援しました。',
+    '此外，我亦曾為 {0}，以及{1}提供聯盟合作支援。',
+  ],
+  links: [
+    [['JTB’s travel platform, anyBOUND,', 'JTBの旅行プラットフォーム「anyBOUND」', 'JTB 的旅遊平台 anyBOUND'], PM + '/usecase/jtb_leaps/'],
+    [['a Japanese bank entering digital assets', '国内銀行のデジタルアセット領域への参入', '一家日本的銀行進軍數碼資產領域'], PM + '/usecase/digital-asset-alliance/'],
+  ],
+};
 
 export const started = [
   {
     name: 'Japan Stablecoin Summit',
     role: ['Co-organizer', '共同運営', '聯合主辦'],
     text: [
-      'Two editions so far: 300 people in September 2025 and 280 in February 2026, from banks, regulators, law firms and global protocols.',
-      'これまでに2回開催。2025年9月は300名、2026年2月は280名が来場し、銀行、規制当局、法律事務所、海外プロトコルの関係者が集まりました。',
-      '至今舉辦兩屆，2025年9月有300人、2026年2月有280人出席，來自銀行、監管機構、律師事務所和國際區塊鏈項目。',
+      'Two editions so far, with 300 people in September 2025 and 280 in February 2026. Japan’s Financial Services Agency and SMBC spoke at both.',
+      'これまでに2回開催し、2025年9月は300名、2026年2月は280名が来場しました。金融庁と三井住友銀行は、2回とも登壇しています。',
+      '至今舉辦兩屆，2025年9月有300人、2026年2月有280人出席。日本金融廳和三井住友銀行兩屆均有代表發言。',
     ],
     url: PM + '/magazine/activity/145380/',
   },
@@ -204,17 +231,19 @@ export const ui = {
   },
   workTitle: ['Who I’ve connected', 'つないできた企業', '我促成的合作'],
   workIntro: [
-    `Since ${totals.since} I’ve signed ${totals.contracts}+ contracts with ${totals.organizations}+ organizations at Pacific Meta. These are some of the ones I can talk about.`,
-    `${totals.since}年以降、Pacific Metaで${totals.organizations}社以上と、${totals.contracts}件以上の契約を結びました。以下は、公開できるものの一部です。`,
-    `自${totals.since}年起，我在 Pacific Meta 與${totals.organizations}多家機構簽訂了${totals.contracts}多份合約。以下是部分可以公開的項目。`,
+    `Since ${totals.since} I’ve signed ${totals.contracts}+ contracts with ${totals.organizations}+ organizations at Pacific Meta. Here is some of that work, plus one deal from before.`,
+    `${totals.since}年以降、Pacific Metaで${totals.organizations}社以上と、${totals.contracts}件以上の契約を結びました。公開できるものの一部と、それ以前に携わった1件をご紹介します。`,
+    `自${totals.since}年起，我在 Pacific Meta 與${totals.organizations}多家機構簽訂了${totals.contracts}多份合約。以下是部分可以公開的項目，以及一宗較早前參與的交易。`,
   ],
+  abroad: ['From abroad', '海外から', '來自海外'],
+  japan: ['Into Japan', '日本へ', '進入日本'],
   source: ['Source', '出典', '來源'],
   startedTitle: ['What I’ve helped start', '立ち上げに関わった場', '我參與創辦的活動與社群'],
   talksTitle: ['Speaking', '登壇', '演講'],
   talksIntro: [
-    'Mostly as a moderator, on stablecoins, regulation and what institutions need.',
-    'ステーブルコイン、規制、金融機関のニーズをテーマに、主にモデレーターとして登壇しています。',
-    '多數擔任主持人，主題圍繞穩定幣、監管和金融機構的實際需要。',
+    'Mostly as a moderator, on regulation, payments, AI and what institutions need.',
+    '規制、決済、AI、金融機関のニーズをテーマに、主にモデレーターとして登壇しています。',
+    '多數擔任主持人，主題圍繞監管、支付、人工智能和金融機構的實際需要。',
   ],
   careerTitle: ['Career', '経歴', '經歷'],
   careerIntro: [
@@ -234,7 +263,7 @@ export const ui = {
   youtube: ['Watch them sing', '演奏動画を見る', '觀看演出'],
   instagram: ['More photos and videos on Instagram', 'Instagramで写真と動画を見る', '在 Instagram 觀看更多相片和影片'],
   next: ['Next on stage', '今後の出演', '即將演出'],
-  contactTitle: ['Working on something between Japan and the rest of the world?', '日本と海外をつなぐ案件をお持ちですか？', '正在籌劃日本與海外的合作？'],
+  contactTitle: ['Working on something between Japan and the rest of the world?', '日本と海外を|つなぐ案件を|お持ちですか？', '正在籌劃|日本與海外的|合作？'],
   contactText: ['Message me on LinkedIn.', 'LinkedInでお気軽にご連絡ください。', '歡迎在 LinkedIn 與我聯絡。'],
   summitAlt: ['Andy Hung and three panelists on stage at Blockchain Summit 2026 Autumn', 'Blockchain Summit 2026 Autumnのステージに立つAndy Hungと3名の登壇者', 'Andy Hung 與三位座談嘉賓在 Blockchain Summit 2026 Autumn 台上合照'],
   summitCaption: [

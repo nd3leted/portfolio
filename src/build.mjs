@@ -19,8 +19,8 @@ const LANGS = [
 function page(i) {
   const lang = LANGS[i];
   const t = (v) => { if (typeof v === 'string') return esc(v); if (!v?.[i]) throw new Error('missing translation: ' + JSON.stringify(v)); return esc(v[i]); };
-  // Chinese has no spaces, so keep these words whole in large headings.
-  const heading = (v) => (lang.code === 'zh-Hant' ? t(v).replace(/海外|區塊鏈|公司|日本|銀行|企業|牽線搭橋。|籌劃|合作？/g, '<span class="whole">$&</span>') : t(v));
+  const heading = (v) => t(v).replace(/\|/g, '<wbr>');
+  const plain = (v) => t(v).replace(/\|/g, '');
   const cjk = i > 0;
   const up = lang.dir ? '../' : '';
   const ext = (href, text, cls = '') => `<a${cls && ` class="${cls}"`} href="${esc(href)}" target="_blank" rel="noopener">${text}</a>`;
@@ -35,13 +35,13 @@ function page(i) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${t(c.intro.title)}</title>
-<meta name="description" content="${t(c.intro.lead)}">
+<meta name="description" content="${plain(c.intro.lead)} ${t(c.intro.body)}">
 <link rel="canonical" href="${here}">
 ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${c.site}${l.dir}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${c.site}">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="${t(c.intro.title)}">
-<meta property="og:description" content="${t(c.intro.lead)}">
+<meta property="og:description" content="${plain(c.intro.lead)}">
 <meta property="og:url" content="${here}">
 <meta property="og:image" content="${c.site}${lang.share}">
 <meta name="twitter:card" content="summary_large_image">
@@ -73,17 +73,24 @@ ${LANGS.map((l, k) => (k === i ? `    <span aria-current="true" lang="${l.code}"
   <img src="${up}andy-hung.jpg" width="1280" height="853" alt="${t(c.ui.portraitAlt)}">
 </section>
 
+<section class="why wrap">
+  <h2>${t(c.intro.whyTitle)}</h2>
+  <p>${t(c.intro.why)}</p>
+</section>
+
 <section id="work" class="wrap">
   <h2>${t(c.ui.workTitle)}</h2>
   <p class="intro">${t(c.ui.workIntro)}</p>
+  <p class="ends"><span>${t(c.ui.abroad)}</span> <span>${t(c.ui.japan)}</span></p>
   <ol class="links">
 ${c.work.map((w) => `    <li>
-      <p class="from">${t(w.from)}</p>
+      <p class="from">${heading(w.from)}</p>
       <p class="how"><span>${t(w.how)}</span></p>
-      <p class="to">${t(w.to)}</p>
-      <p class="note"><b>${t(w.when)}</b> ${t(w.note)} ${ext(w.url, t(c.ui.source))}</p>
+      <p class="to">${heading(w.to)}</p>
+      <p class="note"><b>${t(w.when)}</b> ${t(w.note)}${w.url ? ' ' + ext(w.url, t(c.ui.source)) : ''}</p>
     </li>`).join('\n')}
   </ol>
+  <p class="also">${t(c.also.text).replace(/\{(\d)\}/g, (_, n) => ext(c.also.links[n][1], t(c.also.links[n][0])))}</p>
 
   <div class="photos">
 ${[['andy-blockchain-summit', c.ui.summitAlt, c.ui.summitCaption], ['andy-stablecoin-summit', c.ui.stablecoinAlt, c.ui.stablecoinCaption]].map(([file, alt, caption]) => `    <figure>
