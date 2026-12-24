@@ -35,13 +35,13 @@ function page(i) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${t(c.intro.title)}</title>
-<meta name="description" content="${plain(c.intro.lead)} ${t(c.intro.body)}">
+<meta name="description" content="${plain(c.intro.lead)} ${plain(c.intro.sub)} ${t(c.intro.body)}">
 <link rel="canonical" href="${here}">
 ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${c.site}${l.dir}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${c.site}">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="${t(c.intro.title)}">
-<meta property="og:description" content="${plain(c.intro.lead)}">
+<meta property="og:description" content="${plain(c.intro.lead)} ${plain(c.intro.sub)}">
 <meta property="og:url" content="${here}">
 <meta property="og:image" content="${c.site}${lang.share}">
 <meta name="twitter:card" content="summary_large_image">
@@ -67,6 +67,7 @@ ${LANGS.map((l, k) => (k === i ? `    <span aria-current="true" lang="${l.code}"
   <div class="hero-text">
     <h1>Andy Hung</h1>
     <p class="lead">${heading(c.intro.lead)}</p>
+    <p class="sub">${heading(c.intro.sub)}</p>
     <p>${t(c.intro.body)}</p>
     <p class="hero-links">${ext(c.links.linkedin, 'LinkedIn')} ${ext(c.links.x, 'X')} ${ext(c.links.instagram, 'Instagram')}</p>
   </div>

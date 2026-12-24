@@ -15,9 +15,14 @@ export const links = {
 export const intro = {
   title: ['Andy Hung, Head of Alliance at Pacific Meta', 'Andy Hung | Pacific Meta アライアンス責任者', 'Andy Hung | Pacific Meta 聯盟合作主管'],
   lead: [
-    'I help great, secure technology from around the world take root in Japan.',
-    '安全で優れた|世界の技術を、|日本に|根づかせる。',
-    '讓世界各地|安全而出色的|技術，|在日本|落地生根。',
+    'Bringing the next era of technology to Japan.',
+    '次世代の|技術を、|日本へ。',
+    '引領|新世代科技，|走進日本。',
+  ],
+  sub: [
+    'I help great, secure technology from around the world take root here.',
+    '安全で優れた|世界の|技術が、|この国に|根づくよう|橋渡しを|しています。',
+    '讓世界各地|安全而出色的|科技，|在這裡|落地生根。',
   ],
   body: [
     'I’m Head of Alliance at Pacific Meta in Tokyo. Today the work is mostly blockchain; before that it was cross-border M&A and renewable energy. I’m from Hong Kong, and I work in English, Japanese, Mandarin and Cantonese.',
