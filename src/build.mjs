@@ -134,8 +134,8 @@ ${c.career.map(([when, what, note]) => `    <div><dt>${t(when)}</dt><dd><b>${t(w
 
 <section id="singing" class="singing">
   <figure class="stage">
-    <img src="${up}lockers-stage.jpg" width="2000" height="971" loading="lazy" alt="${t(c.ui.stageAlt)}">
-    <figcaption>${t(c.ui.stageCaption)}</figcaption>
+    <iframe src="https://www.youtube-nocookie.com/embed/${c.chorus.video}?hl=${lang.code === 'zh-Hant' ? 'zh-TW' : lang.code}" title="${t(c.ui.videoTitle)}" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <figcaption>${ext('https://www.youtube.com/watch?v=' + c.chorus.video, t(c.ui.videoCaption))}</figcaption>
   </figure>
   <div class="wrap">
     <div>

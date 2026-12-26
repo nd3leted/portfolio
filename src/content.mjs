@@ -211,6 +211,7 @@ export const chorus = {
   url: ['https://tokyo.lockerschorus.org/english', 'https://tokyo.lockerschorus.org/', 'https://tokyo.lockerschorus.org/english'],
   youtube: 'https://www.youtube.com/channel/UCpRMyNYE756biA00lmMhauA',
   instagram: 'https://www.instagram.com/the_lockers_chorus/',
+  video: '7jPZ7KXzmJ8',
   // just-intonation ratios of a barbershop seventh, high to low
   parts: [
     [['Tenor', 'テナー', '高音 Tenor'], 10],
@@ -278,8 +279,8 @@ export const ui = {
   ],
   stablecoinAlt: ['Andy Hung moderating a panel in front of a full room at Japan Stablecoin Summit #2', '満席の会場でパネルのモデレーターを務めるAndy Hung（Japan Stablecoin Summit #2）', 'Andy Hung 在 Japan Stablecoin Summit #2 座無虛席的會場主持座談'],
   stablecoinCaption: ['Moderating at Japan Stablecoin Summit #2, February 2026.', 'Japan Stablecoin Summit #2でモデレーターを担当。2026年2月。', '主持 Japan Stablecoin Summit #2 座談，2026年2月。'],
-  stageAlt: ['The Lockers Tokyo singing on stage in black with yellow ties', '黒い衣装に黄色のタイで歌うThe Lockers Tokyo', 'The Lockers Tokyo 身穿黑衣、結上黃色領帶在台上演唱'],
-  stageCaption: ['Japan Barbershop Chorus Festival, Tokyo, October 2025', '日本バーバーショップ・コーラス・フェスティバル（2025年10月、東京）', 'Japan Barbershop Chorus Festival（2025年10月，東京）'],
+  videoTitle: ['The Lockers Tokyo singing “I Want You To Want Me” at the 2025 Chorus Contest', 'The Lockers Tokyo「I Want You To Want Me」2025年 世界大会コーラスコンテスト', 'The Lockers Tokyo 於2025年國際合唱比賽演唱〈I Want You To Want Me〉'],
+  videoCaption: ['“I Want You To Want Me”, Barbershop Harmony Society International Convention, 2025', '「I Want You To Want Me」Barbershop Harmony Society 世界大会（2025年）', '〈I Want You To Want Me〉，Barbershop Harmony Society 國際大會（2025年）'],
   portraitAlt: ['Andy Hung speaking on stage at Blockchain Summit 2026 Autumn', 'Blockchain Summit 2026 Autumnのステージで話すAndy Hung', 'Andy Hung 在 Blockchain Summit 2026 Autumn 台上發言'],
   talkAlt: ['Andy Hung moderating at Merkle Science Meet Hong Kong', 'Merkle Science Meet Hong Kongでモデレーターを務めるAndy Hung', 'Andy Hung 在 Merkle Science Meet Hong Kong 擔任主持人'],
 };
