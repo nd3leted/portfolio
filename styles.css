@@ -135,9 +135,9 @@ time { font-variant-numeric: tabular-nums; }
 /* Singing */
 .singing { color: #fff; background: var(--burgundy); padding-bottom: 104px; }
 .top :focus-visible, .hero :focus-visible, .singing :focus-visible { outline-color: #fff; }
-.stage { margin-bottom: 88px; }
-.stage img { display: block; width: 100%; height: min(48.5vw, 760px); object-fit: cover; object-position: 50% 40%; }
-.stage figcaption { padding: 12px var(--side) 0; font-size: 0.9375rem; }
+.stage { margin-bottom: 88px; padding: 104px var(--side) 0; }
+.stage iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
+.stage figcaption { padding-top: 12px; font-size: 0.9375rem; }
 .singing .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
 .singing h2 { margin-bottom: 16px; }
 .shows { margin-top: 32px; }
@@ -181,8 +181,8 @@ time { font-variant-numeric: tabular-nums; }
   .ends { display: flex; gap: 8px; }
   .ends span:first-child::after { content: ' →'; }
   .singing { padding-bottom: 72px; }
-  .stage { margin-bottom: 48px; }
-  .stage img { height: auto; }
+  .stage { margin-bottom: 48px; padding: 0; }
+  .stage figcaption { padding: 12px var(--edge) 0; }
   .singing .wrap { gap: 48px; }
   .links li { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .how { text-align: left; padding-left: 14px; }
