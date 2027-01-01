@@ -116,8 +116,8 @@ ${c.started.map((s) => `    <div>
     <h2>${t(c.ui.talksTitle)}</h2>
     <p class="intro">${t(c.ui.talksIntro)}</p>
     <ul class="talks">
-${c.talks.map(([d, name, topic, role, place, url]) => `      <li>
-        <time datetime="${d}">${month(d)}</time>
+${c.talks.map(([d, name, topic, role, place, url]) => `      <li${d.length > 7 ? ` data-until="${d}"` : ''}>
+        <time datetime="${d}">${d.length > 7 ? day(d) : month(d)}</time>
         <div>${ext(url, esc(name))}${topic ? `<br>${t(topic)}` : ''}<br><span class="quiet">${t(c.talkRoles[role])}${place ? [', ', '、', '，'][i] + t(place) : ''}</span></div>
       </li>`).join('\n')}
     </ul>
