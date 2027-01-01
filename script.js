@@ -1,4 +1,4 @@
-// Drop chorus dates once they have passed.
+// Drop upcoming talks and chorus dates once they have passed.
 const today = new Date().toLocaleDateString('sv', { timeZone: 'Asia/Tokyo' });
 document.querySelectorAll('[data-until]').forEach((el) => {
   if (el.dataset.until < today) el.remove();

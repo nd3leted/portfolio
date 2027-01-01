@@ -150,7 +150,9 @@ export const started = [
   },
 ];
 
+// A full date (YYYY-MM-DD) is an upcoming event, and it drops off the page after that day. Past talks use YYYY-MM.
 export const talks = [
+  ['2027-03-04', 'Blockchain Summit 2027 Spring', ['Coming up, co-hosted by Pacific Meta and Credit Saison. I’m curating the event and signing the sponsors.', 'Pacific Metaとクレディセゾンの共催で開催予定。企画とスポンサー獲得を担当しています。', '即將舉行，由 Pacific Meta 與 Credit Saison 合辦。我負責策劃活動和招攬贊助商。'], 'm', ['Tokyo', '東京', '東京'], PM + '/news/press-release/bcs-2027-spring/'],
   ['2026-11', 'Merkle Science Meet Hong Kong', 'Navigating Compliance Across APAC', 'm', ['Hong Kong', '香港', '香港'], 'https://luma.com/f092bwll'],
   ['2026-10', 'Blockchain Summit 2026 Autumn', 'The Global AI Economy Where Japan Fits In', 'm', ['Tokyo', '東京', '東京'], PM + '/bcs-2026-autumn/program/'],
   ['2026-03', 'WalletCon Cannes 2026', 'Designing for Regulation: Payments That Can Scale', 'p', ['Cannes', 'カンヌ', '康城'], PM + '/news/info/6554/'],
